@@ -183,6 +183,9 @@
   .resize {
     resize: both;
   }
+  .flex-col {
+    flex-direction: column;
+  }
   .items-center {
     align-items: center;
   }
@@ -192,15 +195,55 @@
   .justify-center {
     justify-content: center;
   }
+  .gap-\[5px\] {
+    gap: 5px;
+  }
   .gap-\[10px\] {
     gap: 10px;
+  }
+  .gap-\[15px\] {
+    gap: 15px;
+  }
+  .gap-\[20px\] {
+    gap: 20px;
+  }
+  .rounded-\[10px\] {
+    border-radius: 10px;
   }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-1 {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-\[\#B4B4B4\] {
+    border-color: #B4B4B4;
+  }
   .bg-\[\#438DB8\] {
     background-color: #438DB8;
+  }
+  .p-\[7px\] {
+    padding: 7px;
+  }
+  .p-\[8px\] {
+    padding: 8px;
+  }
+  .p-\[9px\] {
+    padding: 9px;
+  }
+  .p-\[11px\] {
+    padding: 11px;
+  }
+  .p-\[12px\] {
+    padding: 12px;
+  }
+  .p-\[15px\] {
+    padding: 15px;
+  }
+  .p-\[px\] {
+    padding: px;
   }
   .px-\[1\] {
     padding-inline: 1;
@@ -208,8 +251,14 @@
   .px-\[10px\] {
     padding-inline: 10px;
   }
+  .py-\[7px\] {
+    padding-block: 7px;
+  }
   .py-\[10px\] {
     padding-block: 10px;
+  }
+  .py-\[20px\] {
+    padding-block: 20px;
   }
   .text-center {
     text-align: center;
@@ -217,6 +266,18 @@
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
+  }
+  .text-\[\#B\$B\$B\$\] {
+    color: #B$B$B$;
+  }
+  .text-\[\#B4B4B4\] {
+    color: #B4B4B4;
+  }
+  .text-\[\#B\] {
+    color: #B;
+  }
+  .text-\[\#\] {
+    color: #;
   }
   .text-\[ce\] {
     color: ce;
@@ -246,6 +307,11 @@
       display: none;
     }
   }
+  .md\:flex-row {
+    @media (width >= 48rem) {
+      flex-direction: row;
+    }
+  }
   .md\:justify-between {
     @media (width >= 48rem) {
       justify-content: space-between;
@@ -269,6 +335,11 @@
   .lg\:hidden {
     @media (width >= 64rem) {
       display: none;
+    }
+  }
+  .lg\:flex-row {
+    @media (width >= 64rem) {
+      flex-direction: row;
     }
   }
   .lg\:justify-between {
